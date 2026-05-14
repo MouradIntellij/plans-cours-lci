@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Tableau de bord{% endblock %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>Tableau de bord</h1>
+    <p>Suivi des plans de cours, validations, approbations et revisions.</p>
+  </div>
+  <a class="button primary" href="{% url 'plan_create' %}">Creer un plan</a>
+</section>
+
+<section class="metrics">
+  {% for row in counts %}
+    <article>
+      <strong>{{ row.total }}</strong>
+      <span>{{ row.status }}</span>
+    </article>
+  {% empty %}
+    <article><strong>0</strong><span>Aucun plan</span></article>
+  {% endfor %}
+  <article>
+    <strong>{{ stale_count }}</strong>
+    <span>Non revises depuis 180 jours</span>
+  </article>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>Travaux en cours</h2>
+    <a href="{% url 'plan_list' %}">Voir tout</a>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Cours</th><th>Programme</th><th>Statut</th><th>Maj</th></tr>
+    </thead>
+    <tbody>
+      {% for plan in waiting %}
+        <tr>
+          <td><a href="{{ plan.get_absolute_url }}">{{ plan.offering.course.code }} - {{ plan.title }}</a></td>
+          <td>{{ plan.offering.program.code }}</td>
+          <td><span class="status">{{ plan.get_status_display }}</span></td>
+          <td>{{ plan.updated_at|date:"Y-m-d" }}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="4">Aucun plan en attente.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

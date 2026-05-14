@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}{{ plan.title }}{% endblock %}
+{% block content %}
+<section class="hero compact">
+  <div>
+    <h1>{{ plan.offering.course.code }} - {{ plan.title }}</h1>
+    <p>{{ plan.offering.program.name_fr }} | Session {{ plan.offering.session }} | {{ plan.language|upper }}</p>
+    <p>Heures: {{ plan.offering.course.total_hours }} | Ponderation: {{ plan.offering.course.weighting }} | Competence: {{ plan.offering.course.competency_statement }} - {{ plan.offering.course.competency_code }}</p>
+  </div>
+  <div class="actions">
+    <a class="button" href="{% url 'plan_edit' plan.pk %}">Modifier</a>
+    <a class="button" href="{% url 'plan_pdf' plan.pk %}">PDF</a>
+    <a class="button primary" href="{% url 'plan_submit' plan.pk %}">Soumettre</a>
+  </div>
+</section>
+
+<section class="grid-two">
+  <article class="panel">
+    <h2>Statut</h2>
+    <p><span class="status">{{ plan.get_status_display }}</span></p>
+    <p>Responsable: {{ plan.owner.get_full_name|default:plan.owner.username }}</p>
+    <p>Version courante: {% if plan.current_version %}v{{ plan.current_version.number }}{% else %}aucune{% endif %}</p>
+    {% if plan.official_signature %}
+      <p>Signature finale: {{ plan.official_signature.signature_label }} le {{ plan.official_signature.signed_at|date:"Y-m-d H:i" }}</p>
+    {% endif %}
+  </article>
+  <article class="panel">
+    <h2>Approbation</h2>
+    <form method="post" action="{% url 'plan_approve' plan.pk %}" class="approval">
+      {% csrf_token %}
+      {{ approval_form.as_p }}
+      <button class="primary" type="submit">Approuver l'etape</button>
+    </form>
+    <form method="post" action="{% url 'plan_reject' plan.pk %}" class="approval">
+      {% csrf_token %}
+      {{ approval_form.as_p }}
+      <button class="danger" type="submit">Refuser</button>
+    </form>
+  </article>
+</section>
+
+<section class="panel">
+  <h2>Contenu</h2>
+  {% if plan.current_version %}
+    {% for key, value in plan.current_version.content.items %}
+      <article class="content-block">
+        <h3>{{ key }}</h3>
+        <p>{{ value|linebreaksbr }}</p>
+      </article>
+    {% endfor %}
+    <h3>Evaluations</h3>
+    <table>
+      <thead><tr><th>Titre</th><th>Pourcentage</th></tr></thead>
+      <tbody>
+        {% for assessment in plan.current_version.assessments.all %}
+          <tr><td>{{ assessment.title }}</td><td>{{ assessment.percentage }} %</td></tr>
+        {% empty %}
+          <tr><td colspan="2">Aucune evaluation saisie.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+</section>
+
+<section class="grid-two">
+  <article class="panel">
+    <h2>Historique des versions</h2>
+    <ul class="timeline">
+      {% for version in plan.versions.all %}
+        <li>v{{ version.number }} - {{ version.author }} - {{ version.created_at|date:"Y-m-d H:i" }} - {{ version.change_summary }}</li>
+      {% endfor %}
+    </ul>
+  </article>
+  <article class="panel">
+    <h2>Journal d'audit</h2>
+    <ul class="timeline">
+      {% for log in plan.audit_logs.all|slice:":12" %}
+        <li>{{ log.created_at|date:"Y-m-d H:i" }} - {{ log.section }} - {{ log.action }}</li>
+      {% endfor %}
+    </ul>
+  </article>
+</section>
+{% endblock %}

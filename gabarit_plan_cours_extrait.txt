@@ -1,0 +1,345 @@
+
+
+--- PAGE 1 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 1 2024-12-06 (v. 1.9) 
+ 
+                
+PLAN DE COURS 
+ 
+Identification du cours 
+  
+Nom des programmes – Codes: TECHNIQUES DE L’INFORMATIQUE – 
+PROGRAMMATION - 420.BP 
+PROGRAMMEUR ANALYSTE EN TECHNOLOGIES DE 
+L’INFORMATION – LEA.3Q 
+Titre du cours : TENDANCES TECHNOLOGIQUES 
+Numéro du cours : 420-TT4-AS 
+Nombre d’heures total du cours : 60 
+Pondération : 2-2-2 
+Énoncé de la compétence visée – Code: S’adapter à des technologies informatiques –00SH 
+ 
+Contribution du cours au programme 
+ 
+Situation du cours 
+ 
+Ce cours est situé à la quatrième session du programme Programmeur analyste en technologies de 
+l’information (LEA.3Q) et à la sixième session du programme Techniques de l’informatique -
+Programmation (420.BP). Sa durée est de 60 heures qui sont réparties en 30 heures de théorie et  30 
+heures d’exercices d’application auxquelles s’ajoutent environ 30 heures de travail personnel (devoirs).  
+ 
+Dans les deux programmes ce cours partage le développement de la compétence 00SH avec Stage 
+(420-SG4-AS) offert à la  quatrième session pour LEA.3Q et avec Intégration en entreprise  : 
+programmation (420-EP6-AS) offert à la sixième session pour 420.BP qui en finalisent le développement.  
+ 
+Dans chacun des programmes, Analyse et modélisation de système d’information  (420-AS2-AS) ainsi 
+que Base de données II (420-BD2-AS), offerts à la deuxième session pour LEA.3Q et à la troisième 
+session pour 420.BP; de même que Concepts de la programmation orientée objet  (420-CT2-AS) et 
+Développement web client (420-DW2-AS) offerts à la deuxième session pour les deux programmes sont 
+préalables à ce cours.  
+ 
+Dans le programme LEA.3Q, ce cours est préalable à Stage (420-SG4-AS), offert à la quatrième session 
+et dans le programme 420.BP ce cours est préalable à Intégration en entreprise : programmation (420-
+EP6-AS) offert à la sixième session.  
+ 
+ 
+ 
+ 
+
+
+
+--- PAGE 2 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 2 2024-12-06 (v. 1.9) 
+ 
+Portée du cours 
+Dans ce cours, les étudiants apprendront et comprendront comment utiliser les nouvelles technologies 
+en les familiarisant avec les tendances de l'industrie et les outils nécessaires sur le lieu de travail pour 
+pouvoir travailler en tant que professionnels expérimentés. Des frameworks Javascript front-end tels que 
+VueJs, React, Nodejs et Angular sont introduits. Les étudiants appliqueront les dernières tendances en 
+matière de compilation de fichiers CSS pour créer des versions plus optimisées de leurs fichiers, telles 
+que Saas et LESS. L’amorce Javascript est int roduite pour connaître les derniers besoins en Javascript 
+pour le marché du travail. Le rôle de Bootstrap dans la création de sites Web pouvant être visualisés sur 
+divers écosystèmes et appareils sera exploré. Utilisation de Docker en plus de VSCode dans l eur 
+environnement de développement, pour créer des instances de leur projet et empaqueter leurs 
+applications dans des conteneurs afin de faciliter leur déploiement et leur test avec toutes les exigences 
+minimales requises. 
+ 
+Au terme de ce  cours, les é tudiants acquerront les compétences qui leur permettront de mieux 
+comprendre le développement Web et de devenir des développeurs Web professionnels. Des sujets tels 
+que les systèmes de gestion de paquets et leur fonctionnement avec les cadres Web pourraient être 
+élaborés. Les étudiants créeront un projet en utilisant toutes ces technologies pour créer un portefeuille 
+qui leur donnera un avantage concurrentiel lors de la candidature à des postes de programmation et de 
+développement sur le marché du travail. 
+ 
+ 
+Complexité du cours (standard de la compétence) 
+ 
+Contexte de réalisation de la compétence 
+Les conditions de réalisation de la compétence cible de ce cours sont les suivantes. Ces conditions sont 
+près de la situation d’exercice de la compétence dans le milieu du travail ou de vie.  
+S’adapter à des technologies informatiques – 00SH 
+– À l’aide de sources d’information.  
+– À l’aide d’applications et d’équipement informatique.  
+Vous êtes mis en contact avec ces conditions de mise en œuvre de la compétence , le plus tôt possible, 
+dès le début du cours. La situation finale dans laquelle vous serez placé, à la fin du cours, nécessite 
+l’application de ces conditions. 
+ 
+Éléments et critères de performance de ce cours 
+Les éléments de la compétence sont ses composantes essentielles. Si la compétence est décrite comme 
+un processus, les éléments sont les étapes d’exécution. 
+Les critères de performance sont les exigences particulières fixées d’avance à partir desquelles vous et 
+votre enseignant ou enseignante pourrez porter un jugement objectif sur le degré de développement de 
+la compétence visée. Ils font partie de la description de cette compétence. Ils sont normatifs. 
+Parfois, un même élément apparaît dans plus d’un cours. Si c’est le cas, un chiffre indique le niveau de 
+complexité de son traitement  : niveau un (1), le plus simple, niveau deux (2), complexité moyenne et 
+niveau trois (3), complexité élevée au niveau du standard ministériel. 
+Voici les éléments de la compétence traités dans ce cours et les critères de performance à respecter : 
+ 
+
+
+--- PAGE 3 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 3 2024-12-06 (v. 1.9) 
+ 
+Compétence : S’adapter à des technologies informatiques – 00SH. 
+Critères généraux de performance ministériels et d’établissement : 
+– Sens de la curiosité intellectuelle 
+– Sens de la pensée critique 
+– Sens d’analyse et esprit d’initiative 
+– Sens de l’organisation 
+ 
+Éléments de la compétence  Critères de performance particuliers à chaque élément  
+1. Effectuer une veille technologique.  
+  
+1.1 Recherche efficace de sources d’information.  
+1.2 Utilisation appropriée des outils de veille.  
+1.3 Analyse juste de l’information recueillie. 
+1.4 Détermination judicieuse des technologies à 
+expérimenter.  
+2. Expérimenter une technologie 
+matérielle ou logicielle  
+2.1 Raccordement correct de l’équipement 
+informatique et des périphériques nécessaires.  
+2.2 Installation correcte des applications ou des outils 
+de développement nécessaires.  
+2.3 Mise à l’essai adéquate de la technologie. 
+2.4 Manifestation d’attitudes et de comportements 
+démontrant l’autonomie et l’ouverture d’esprit.  
+3. Formuler des avis sur la 
+technologie. 
+3.1 Participation active aux discussions. 
+3.2 Justification adéquate du potentiel de la 
+technologie.  
+ 
+ 
+ 
+ 
+ 
+Principaux thèmes traités (contenus) 
+ 
+Voici la liste des grands titres des contenus à traiter essentiellement dans ce cours : 
+1. Gestions des conteneurs  
+• Installation de Docker Desktop 
+• Docker Hub et Lancer votre premier conteneur 
+• Gestion des conteneurs et les volumes 
+• Créer votre propre conteneur 
+2. Javascript ES6 (Introduction ou révision) 
+3. React.js, Node.js (ou Deno.js) et gestion des packages NPM  
+ 
+ 
+
+
+--- PAGE 4 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 4 2024-12-06 (v. 1.9) 
+ 
+Activités d’apprentissage 
+ 
+Voici une idée des activités d’apprentissage appropriées à la nature de la compétence cible de ce cours. 
+L’ensemble des activités d’apprentissage prévues pour ce cours fait partie du calendrier des activités 
+établi en complément au plan de cours. 
+– Participation et application actif pendant la démonstration de l’enseignant  
+– Étude de cas 
+– Projet 
+– Résolution des problèmes pratiques 
+– Travaux et discussions de groupe 
+ 
+Modalités d’évaluation des apprentissages 
+ 
+L’évaluation de vos apprentissages se réalise selon deux modes indissociables  : l’évaluation formative 
+et l’évaluation pour fin de sanction (sommative). Ces deux modes sont formels. Le quand et le comment 
+sont indiqués au calendrier des activités à la colonne « Plan d’évaluation formative et sommative ». 
+Évaluation formative 
+Après une activité d’apprentissage ou un bloc d’apprentissage, un moment d’arrêt est prévu pour une 
+introspection. Vous vous informez sur ce qui est compris et réussi et cherchez à porter un diagnostic sur 
+la nature et l’origine des lacunes constatées. Ces moments d’arrêt se réalisent à l’aide de moyens simples 
+– tests éclair, jeux d’association, journal de bord, portfolio, questions, production d’échantillons, etc. – 
+L’évaluation formative est fréquente et couvre le plus d’aspects possible. Elle se réalise durant le cours, 
+individuellement ou collectivement, et débouche sur des décisions dans l’immédiat. C’est vous qui avez 
+la plus grande part de travail lors des corrections individuelles ou collectives, des ajustements et 
+autres tâches d’autoévaluation. Le but n’est pas le cumul des notes. 
+Si, tout au long de la session, vous prenez au sérieux les résultats obtenus lors de l’évaluation formative, 
+vous vous assurez d’être préparé adéquatement aux épreuves pour fin de sanction (sommative ). Vous 
+connaitrez ainsi le progrès réalisé dans l’exercice de la compétence visée au niveau attendu selon le 
+contexte de réalisation et les critères de performance fixés d’avance.  
+Voici quelques exemples de moyens d’évaluation formative appropriés à la compétence visée, choisis 
+pour ce cours : 
+– Laboratoires de fin de chapitres qui seront corrigés en classe 
+– Travaux de groupes 
+– Études de cas traités en classe et devoirs 
+– Rétroaction de l’enseignant 
+ 
+Évaluation pour fin de sanction (sommative) 
+L’évaluation sommative a lieu habituellement v ers la mi-session et la fin de session pour vous laisser le 
+temps d’intégrer vos apprentissages et apprendre à les transférer dans des situations liées à la 
+compétence visée. Le matériel d’évaluation sommative est préparé par votre enseignant ou enseignante 
+
+
+--- PAGE 5 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 5 2024-12-06 (v. 1.9) 
+ 
+à partir de la description de la compétence cible du cours: ses éléments, son contexte de réalisation et 
+ses critères de performance. 
+Le travail réalisé dans le cadre de l’évaluation sommative est noté. Il a pour but la sanction de vos 
+acquis. 
+Voici l’information concernant l’évaluation sommative pour ce cours et la répartition des notes : 
+ 
+ 
+Type d’évaluation Pondération 
+Examen mi-session 30 % 
+Projet 30 % 
+Examen Final  40 % 
+Total 100 % 
+ 
+Exigences de l’établissement 
+ 
+Engagement de l’élève 
+En vous inscrivant à ce cours, vous vous engagez à : 
+– vous procurer le matériel nécessaire aux activités du cours dès le début de la session;  
+– participer aux activités d’apprentissage et d’évaluation formative et sommative planifiées au calendrier 
+d’activités; 
+– effectuer le travail personnel prescrit; 
+– remettre à temps les travaux exigés. 
+ 
+Engagement de l’enseignant ou de l’enseignante 
+Votre enseignant ou enseignante s’engage à : 
+– créer des situations d’apprentissage variées vous permettant de mettre en pratique les 
+connaissances, les gestes et les comportements professionnels de la nature de la compétence cible 
+du cours; 
+– planifier des activités d’évaluation formative suffisantes et appropriées  – correctives et 
+d’enrichissement – vous permettant d’avoir une rétroaction fréquente pour être bien informé du 
+progrès réalisé; 
+– vous placer dans des situations d’évaluation sommative appropriées à la compétence cible du cours; 
+– évaluer dans des délais raisonnables les travaux selon les critères connus de vous, dans un esprit 
+d’équité et de justice. 
+
+
+--- PAGE 6 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 6 2024-12-06 (v. 1.9) 
+ 
+ 
+La politique institutionnelle d’évaluation des apprentissages (PIEA) du Collège LaSalle est 
+appliquée à tous les programmes dispensés dans l’établissement. Voici quelques -unes de ses 
+clauses : 
+Exigences linguistiques (article 5.7) 
+Les enseignants ont le devoir de relever les erreurs linguistiques et de soustraire un nombre de points 
+correspondant aux fautes relevées dans une épreuve. 
+Voici le % – en lien avec les exigences lin guistiques – pouvant être attribué  à chacune des épreuves 
+administrées aux fins de sanction : 
+– jusqu’à 10% pour LEA.3Q et 15% pour 420.BP 
+Présence au cours (article 5.12) 
+La présence et la participation aux cours et aux activités d’évaluation formative et sommative sont 
+obligatoires pour tous les élèves. 
+L’enseignant ou l’enseignante a la responsabilité de contrôler les absences des élèves aux séances de 
+cours et d’évaluer les motifs de leurs manquements.  
+L’élève qui présente un nombre d’heures d’absence supérieur à la norme tolérée pour un cours peut se 
+voir refuser l’accès à l’épreuve finale de ce cours. 
+Plagiat et fraude (article 5.16) 
+Le plagiat, la tentative de plagiat ou la coopération à un plagiat lors d'une épreuve ou d’un travail faisant 
+l’objet d’une évaluation constituent une infraction, notamment (sans que cette liste soit exhaustive):  
+– l’utilisation ( citation, paraphrase, résumé, traduction, insertion)  totale ou partielle de l’œuvre 
+d’autrui (texte, illustration, film, musique, etc. sur papier ou en ligne) en la faisant passer pour 
+sienne et/ou en omettant d’indiquer la référence;  
+– l’utilisation pendant un examen de la copie d’examen d’un autre élève;  
+– l’utilisation d’une épreuve effectuée dans un autre cours ou d’un projet déjà remis dans le passé 
+en le faisant passer comme document original. 
+La fraude, la tentative de fraude ou la coopération à une fraude constituent une infraction, 
+notamment (sans que cette liste soit exhaustive): 
+– la possession ou l’utilisation pendant un examen de tout document, matériel ou équipement non 
+autorisé, incluant le recours aux outils technologiques;  
+– l’exécution par une autre personne d’un travail faisant l’objet d’une évaluation;  
+– la substitution de personne lors d’un examen ou d’un travail faisant l’objet d’une évaluation;  
+– la possession des questions ou des réponses de l’examen; 
+– l’obtention de toute aide non autorisée au préalable par l’enseignant. 
+Tout plagiat, toute tentative de plagiat ou de fraude ou toute collaboration à un plagiat ou à une fraude 
+est interdit et considéré comme une faute grave. Ainsi, tout cas de plagiat ou de fraude entraîne la note 
+« 0 » pour la totalité de l’évaluation en ca use. De plus, une note est inscrite au dossier de l’élève, qui 
+reçoit un avis écrit de sa direction de programme à cet effet. 
+Dans le cas de récidive, dans le même cours ou dans un autre cours, l’élève se voit octroyer un « 0 » 
+pour le cours concerné. Une deuxième note est inscrite au dossier de l’élève et celui -ci reçoit une 
+convocation de la part de sa direction de programme. Lors d’une troisième infraction, il peut être renvoyé 
+du Collège. 
+Dans le cas de récidive, dans le même cours ou dans un autre cours,  l’élève se voit octroyer un « 0 » 
+pour le cours concerné. Une deuxième note est inscrite au dossier de l’élève et celui -ci reçoit une 
+
+
+--- PAGE 7 ---
+Toute reproduction totale ou partielle de ce document est interdite sans l'autorisation  
+écrite du Collège LaSalle. Le contrevenant s’expose à des poursuites. 
+ 
+© Collège LaSalle 7 2024-12-06 (v. 1.9) 
+ 
+convocation de la part de sa direction de programme. Lors d’une troisième infraction, il peut être expulsé 
+du Collège. 
+Remise des travaux et épreuves (article 5.8) 
+Toute épreuve doit être remise en classe au moment déterminé par l’enseignant  ou l’enseignante. Tout 
+retard entraîne la note zéro (0). 
+Sur présentation d’une pièce justificative officielle ou d’un motif suffisant, l’élève peut solliciter un délai 
+auprès de son enseignant ou enseignante qui pourra accepter ou refuser le travail et appliquer une 
+pénalité pour le retard. 
+La direction de programme n’accepte aucun travail d’élève. Les travaux doivent être remis directement 
+à l’enseignant ou l’enseignante. 
+ 
+Rappel des règlements et ligne de conduite à observer 
+Retard à un cours 
+L’enseignant ou l’enseignante peut refuser l’accès à son cours à un élève retardataire. Ce retard entraîne 
+une absence pour cette période. 
+Note : L’élève qui arrive en retard assume le fait que les informations manquées ne lui seront pas 
+répétées. Il a donc la responsabilité de demander à ses pairs, le cas échéant. Un retard après la pause -
+café ainsi qu’un départ avant la fin du cours peut entraîner une ou des absence(s). 
+Boire et manger dans la classe 
+Il est interdit de manger ou de boire dans les salles de cours, les vestiaires et le Centre de documentation. 
+Les repas se prennent exclusivement à la cafétéria, dans les salles où se trouvent des machines 
+distributrices et dans les salons étudiants. 
+ 
+Matériel obligatoire pour ce cours 
+ 
+– Ordinateur portable selon spécifications présentées sur le site Internet du  
+Collège LaSalle. Apportez vos propres appareils technologiques. 2019.  
+˂ http://www.collegelasalle.com/futurs-etudiants/apportez-vos-appareils-personnels˃ ˃  
+ 
+Bibliographie pour ce cours 
+ 
+Tous les documents liés au cours seront téléversés sur Omnivox tout au long du semestre.  
+ 
+ 
+Approbation de la direction des études :  
+ 
+ 
+ 
+ 

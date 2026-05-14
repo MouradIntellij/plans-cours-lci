@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: Arial, sans-serif; color: #17202a; font-size: 12px; }
+    h1 { font-size: 22px; margin-bottom: 4px; }
+    h2 { font-size: 15px; border-bottom: 1px solid #ccd5df; padding-bottom: 4px; }
+    .meta { color: #52616f; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td { border: 1px solid #ccd5df; padding: 6px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>{{ plan.offering.course.code }} - {{ plan.title }}</h1>
+  <p class="meta">{{ plan.offering.program.name_fr }} | Session {{ plan.offering.session }} | {{ plan.language|upper }}</p>
+  <p class="meta">Heures: {{ plan.offering.course.total_hours }} | Ponderation: {{ plan.offering.course.weighting }} | Competence: {{ plan.offering.course.competency_statement }} - {{ plan.offering.course.competency_code }}</p>
+  {% if plan.current_version %}
+    {% for key, value in plan.current_version.content.items %}
+      <h2>{{ key }}</h2>
+      <p>{{ value|linebreaksbr }}</p>
+    {% endfor %}
+    <h2>Evaluations</h2>
+    <table>
+      <thead><tr><th>Evaluation</th><th>Pourcentage</th></tr></thead>
+      <tbody>
+        {% for assessment in plan.current_version.assessments.all %}
+          <tr><td>{{ assessment.title }}</td><td>{{ assessment.percentage }} %</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+  {% if plan.official_signature %}
+    <p>Signature officielle: {{ plan.official_signature.signature_label }} - {{ plan.official_signature.signed_at|date:"Y-m-d H:i" }}</p>
+  {% endif %}
+</body>
+</html>

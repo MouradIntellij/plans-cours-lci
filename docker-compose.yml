@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: plans_cours
+      POSTGRES_USER: plans_user
+      POSTGRES_PASSWORD: plans_password_change_me
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  web:
+    build: .
+    environment:
+      DEBUG: "False"
+      SECRET_KEY: "change-me-in-production"
+      ALLOWED_HOSTS: "localhost,127.0.0.1"
+      DATABASE_URL: "postgres://plans_user:plans_password_change_me@db:5432/plans_cours"
+    depends_on:
+      - db
+    ports:
+      - "8000:8000"
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py collectstatic --noinput &&
+             waitress-serve --listen=0.0.0.0:8000 config.wsgi:application"
+
+volumes:
+  postgres_data:

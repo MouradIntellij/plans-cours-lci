@@ -1,0 +1,17 @@
+.venv/
+.tmp/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+*.log
+.server.pid
+.env
+.env.*
+!/.env.example
+staticfiles/
+media/
+gabarit_plan_cours_extrait.txt

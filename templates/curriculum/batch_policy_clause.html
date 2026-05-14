@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Batch{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Mise a jour en lot - clause IA</h1>
+  <form method="post" class="form-grid">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="primary" type="submit">Previsualiser / appliquer</button>
+  </form>
+</section>
+{% if operation %}
+<section class="panel">
+  <h2>Previsualisation batch #{{ operation.pk }}</h2>
+  <table>
+    <thead><tr><th>Plan</th><th>Ancienne clause</th><th>Nouvelle clause</th></tr></thead>
+    <tbody>
+      {% for item in operation.preview %}
+        <tr><td>{{ item.code }}</td><td>{{ item.old }}</td><td>{{ item.new }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+{% endblock %}

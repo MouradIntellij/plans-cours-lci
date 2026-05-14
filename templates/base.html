@@ -1,0 +1,42 @@
+{% load static %}
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Gestion des plans de cours{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{% url 'dashboard' %}">Plans de cours</a>
+    <nav>
+      <a href="{% url 'plan_list' %}">Plans</a>
+      <a href="{% url 'plan_create' %}">Nouveau</a>
+      <a href="{% url 'export_plans_excel' %}">Excel</a>
+      <a href="{% url 'batch_policy_clause' %}">Batch</a>
+      <a href="{% url 'import_courses' %}">Import cours</a>
+      <a href="/admin/">Admin</a>
+    </nav>
+    <div class="session">
+      {% if request.user.is_authenticated %}
+        <span>{{ request.user.username }}</span>
+        <form method="post" action="{% url 'logout' %}">
+          {% csrf_token %}
+          <button type="submit">Sortir</button>
+        </form>
+      {% endif %}
+    </div>
+  </header>
+  <main class="page">
+    {% if messages %}
+      <div class="messages">
+        {% for message in messages %}
+          <div class="message {{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

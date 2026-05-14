@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Plans{% endblock %}
+{% block content %}
+<section class="panel">
+  <div class="panel-head">
+    <h1>Plans de cours</h1>
+    <a class="button" href="{% url 'export_plans_excel' %}?{{ request.GET.urlencode }}">Exporter Excel</a>
+  </div>
+  <form class="filters" method="get">
+    <input type="search" name="q" value="{{ request.GET.q }}" placeholder="Code ou titre">
+    <input type="text" name="program" value="{{ request.GET.program }}" placeholder="Programme">
+    <select name="status">
+      <option value="">Tous les statuts</option>
+      {% for value,label in statuses %}
+        <option value="{{ value }}" {% if request.GET.status == value %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+    <select name="language">
+      <option value="">Langue</option>
+      <option value="fr" {% if request.GET.language == "fr" %}selected{% endif %}>FR</option>
+      <option value="en" {% if request.GET.language == "en" %}selected{% endif %}>EN</option>
+    </select>
+    <button type="submit">Filtrer</button>
+  </form>
+  <table>
+    <thead>
+      <tr><th>Cours</th><th>Programme</th><th>Langue</th><th>Statut</th><th>Responsable</th><th></th></tr>
+    </thead>
+    <tbody>
+      {% for plan in plans %}
+        <tr>
+          <td>{{ plan.offering.course.code }} - {{ plan.title }}</td>
+          <td>{{ plan.offering.program.code }}</td>
+          <td>{{ plan.language|upper }}</td>
+          <td><span class="status">{{ plan.get_status_display }}</span></td>
+          <td>{{ plan.owner.get_full_name|default:plan.owner.username }}</td>
+          <td><a href="{{ plan.get_absolute_url }}">Ouvrir</a></td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="6">Aucun resultat.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Modifier{% endblock %}
+{% block content %}
+<section class="panel">
+  <div class="panel-head">
+    <h1>Modifier {{ plan.offering.course.code }}</h1>
+    <a href="{{ plan.get_absolute_url }}">Retour</a>
+  </div>
+  <form method="post" class="form-grid">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="primary" type="submit">Creer une version</button>
+  </form>
+</section>
+{% endblock %}
